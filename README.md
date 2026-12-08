@@ -4,6 +4,8 @@ A modern look for the **World of Warcraft: Wrath of the Lich King 3.3.5a** defau
 
 By **Ghosu**.
 
+![ClassTint UI: character window with stats pane, Combined Backpack, centered unit frames and bronze action bars](screenshots/ui.jpg)
+
 ClassTint keeps Blizzard's own frames and restyles them, so it's light and plays well with other addons.
 
 ## Features
