@@ -1,0 +1,14 @@
+## Interface: 30300
+## Title: ClassTint
+## Notes: Modern "Forever" look for the WotLK 3.3.5a default UI: class colors, centered unit frames, bronze action bars, stats pane, Bagnon skin and bag sorting.
+## Author: Ghosu
+## Version: 1.5.5
+## OptionalDeps: Bagnon
+## SavedVariables: ClassTintDB
+
+ClassTint.lua
+Layout.lua
+Art.lua
+CharPanel.lua
+Sort.lua
+Bags.lua
