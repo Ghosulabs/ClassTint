@@ -34,7 +34,7 @@ ClassTint keeps Blizzard's own frames and restyles them, so it's light and plays
 
 1. Download the latest `ClassTint-x.y.z.zip` from the **Releases** page.
 2. Unzip it into `World of Warcraft/Interface/AddOns/`. You should end up with `Interface/AddOns/ClassTint/ClassTint.toc`.
-3. Restart the game (a `/reload` isn't enough for a new addon).
+3. Restart the game.
 
 If you use GitHub's green **Code → Download ZIP** button instead, the folder is named `ClassTint-main`. Rename it to `ClassTint`, or WoW won't load it.
 
